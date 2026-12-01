@@ -1,5 +1,13 @@
+<<<<<<< HEAD
 _site
 .sass-cache
 .jekyll-cache
 .jekyll-metadata
 vendor
+=======
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+>>>>>>> 4240ce2bf34950b25e8abccc7602f1f330a70ca7
